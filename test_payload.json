@@ -1,0 +1,7 @@
+{
+    "amount": 100,
+    "paymentMethod": "mpesa",
+    "phoneNumber": "841234567",
+    "companyId": "TEST_PAYMENT",
+    "planId": "TEST"
+}

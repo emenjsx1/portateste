@@ -1,0 +1,785 @@
+{
+    "common": {
+        "login": "Entrar",
+        "signup": "Criar Conta",
+        "home": "Sobre",
+        "features": "Funcionalidades",
+        "compatibility": "Compatibilidade",
+        "plans": "Planos",
+        "pricing": "Planos",
+        "contact": "Contacto",
+        "loading": "A carregar...",
+        "error": "Erro",
+        "success": "Sucesso",
+        "getStarted": "Começar Gratuitamente",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "continue": "Continuar",
+        "back": "Voltar",
+        "understood": "Entendido",
+        "select": "Selecionar",
+        "more": "mais",
+        "toCreateNew": "para criar novo",
+        "unexpectedError": "Ocorreu um erro inesperado"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "visitors": "Visitantes",
+        "checkin": "Check-in/out",
+        "reports": "Relatórios",
+        "campaigns": "Campanhas",
+        "whatsapp": "WhatsApp",
+        "templates": "Templates",
+        "billing": "Faturação",
+        "settings": "Configurações",
+        "qrcodes": "QR Code",
+        "kiosk": "Quiosque",
+        "signout": "Sair",
+        "your_company": "Sua Empresa",
+        "visitor_system": "Software de Gestão de Visitantes"
+    },
+    "dashboard": {
+        "greeting": {
+            "morning": "Bom dia",
+            "afternoon": "Boa tarde",
+            "evening": "Boa noite"
+        },
+        "overview": "Visão geral dos acessos e visitantes em tempo real",
+        "activeVisitors": "Visitantes Ativos",
+        "visitsToday": "Visitas Hoje",
+        "thisWeek": "Esta Semana",
+        "avgTime": "Tempo Médio",
+        "weather": {
+            "sunny": "Ensolarado"
+        },
+        "noActiveVisitors": "Nenhum visitante ativo",
+        "noActiveVisitorsDetail": "Os visitantes ativos aparecerão aqui",
+        "present": "Presente",
+        "noDepartment": "Sem departamento",
+        "since": "há",
+        "reports": "Relatórios avançados"
+    },
+    "sectors": {
+        "title": "Soluções para Todos os Sectores",
+        "subtitle": "O PortaControl adapta-se perfeitamente às necessidades específicas do seu negócio ou instituição.",
+        "companies": {
+            "title": "Empresas Corporativas",
+            "description": "Gestão de visitantes, funcionários e prestadores de serviço com controle de acesso rigoroso e relatórios detalhados.",
+            "features": {
+                "0": "Controle de Receção",
+                "1": "Gestão de Salas",
+                "2": "Notificações WhatsApp",
+                "3": "Crachás Digitais"
+            }
+        },
+        "schools": {
+            "title": "Escolas e Universidades",
+            "description": "Segurança reforçada para alunos e staff. Controle de entrada e saída de pais e visitantes externos.",
+            "features": {
+                "0": "Controle de Pais/Encarregados",
+                "1": "Registro de Alunos (Atrasos)",
+                "2": "Segurança no Campus",
+                "3": "Eventos Escolares"
+            }
+        },
+        "hotels": {
+            "title": "Hotéis e Resorts",
+            "description": "Experiência premium para hóspedes e controle estrito de fornecedores e staff.",
+            "features": {
+                "0": "Check-in Rápido",
+                "1": "Controle de Fornecedores",
+                "2": "Áreas Restritas",
+                "3": "Integração PMS"
+            }
+        },
+        "condos": {
+            "title": "Condomínios",
+            "description": "Maior segurança residencial com pré-autorização de visitantes pelos moradores via App.",
+            "features": {
+                "0": "App para Moradores",
+                "1": "Códigos QR Temporários",
+                "2": "Registro de Encomendas",
+                "3": "Portaria Virtual"
+            }
+        },
+        "cta": {
+            "title": "Pronto para transformar a sua recepção?",
+            "button": "Criar Conta Gratuita"
+        }
+    },
+    "landing": {
+        "seo": {
+            "title": "Software de Gestão de Visitantes",
+            "description": "Transforme a gestão de visitantes da sua empresa com o PortaControl. Segurança, agilidade e controle total."
+        },
+        "hero": {
+            "title_part1": "Transforme a gestão de ",
+            "visitors": "visitas",
+            "title_part2": " da sua empresa",
+            "subtitle": "Software completo de gestão de visitantes com QR Code, notificações automáticas, relatórios avançados e campanhas de marketing integradas.",
+            "no_commitment": "Sem compromisso",
+            "setup_time": "Configuração em 5 minutos",
+            "support_included": "Suporte incluído",
+            "realtime_dashboard": "Dashboard em Tempo Real",
+            "online": "Online",
+            "visitors_today": "Visitantes Hoje",
+            "active_now": "Ativos Agora"
+        },
+        "about": {
+            "title": "Sobre o PortaControl",
+            "subtitle": "A solução mais completa e inovadora para gestão de visitantes",
+            "revolution_title": "Revolucionando a Gestão de Visitantes",
+            "description_1": "O <1>PortaControl</1> é um software de gestão de visitantes desenvolvido especificamente para empresas modernas que valorizam a segurança, eficiência e experiência do cliente. Criado pela <3>Easyhost Moçambique</3>, líder em soluções tecnológicas.",
+            "description_2": "Nossa plataforma combina tecnologia de ponta com simplicidade de uso, oferecendo uma solução completa que vai desde o registo de visitantes até campanhas de marketing automatizadas, tudo numa interface intuitiva e responsiva.",
+            "description_3": "Com mais de <1>500 empresas</1> confiando em nossa tecnologia e <3>10,000+ visitantes</3> geridos mensalmente, o PortaControl é a escolha preferida para empresas que buscam excelência operacional.",
+            "cards": {
+                "security": {
+                    "title": "Segurança",
+                    "description": "Dados protegidos com criptografia SSL/TLS"
+                },
+                "performance": {
+                    "title": "Performance",
+                    "description": "99.9% uptime garantido"
+                },
+                "global": {
+                    "title": "Global",
+                    "description": "Acesso de qualquer lugar do mundo"
+                },
+                "support": {
+                    "title": "Suporte",
+                    "description": "Assistência técnica 24/7"
+                }
+            },
+            "mission": {
+                "title": "Nossa Missão",
+                "description": "Democratizar o acesso a tecnologias avançadas de gestão de visitantes, proporcionando às empresas africanas ferramentas de classe mundial para melhorar a segurança, eficiência e experiência do cliente."
+            },
+            "vision": {
+                "title": "Nossa Visão",
+                "description": "Ser a plataforma líder em gestão de visitantes globalmente, reconhecida pela inovação, confiabilidade e impacto positivo na transformação digital das empresas."
+            },
+            "tech_stack": {
+                "title": "Tecnologia de Ponta",
+                "subtitle": "Construído com as mais modernas tecnologias para garantir performance e segurança"
+            }
+        },
+        "compatibility": {
+            "title": "Compatibilidade de Dispositivos",
+            "subtitle": "O PortaControl funciona perfeitamente em qualquer dispositivo. Use via browser ou nossa app mobile dedicada.",
+            "browser": {
+                "title": "Via Browser",
+                "description": "Acesso direto sem instalação"
+            },
+            "mobile_app": {
+                "title": "App Mobile",
+                "description": "Aplicação dedicada para Android e iOS"
+            },
+            "sync": "Sincronização automática entre dispositivos",
+            "devices": {
+                "desktop": "Computador/Desktop",
+                "tablet": "Tablet",
+                "mobile": "Telemóvel"
+            }
+        },
+        "demo": {
+            "title": "Veja o PortaControl em Ação",
+            "subtitle": "Funcionalidades principais que fazem a diferença no dia-a-dia",
+            "cards": {
+                "management": {
+                    "title": "Registo, check-in, check-out e monitorização em tempo real",
+                    "description": "Gestão completa do fluxo de visitantes"
+                },
+                "reports": {
+                    "title": "Relatórios Detalhados",
+                    "description": "Análise por departamento, gestor e períodos personalizados"
+                },
+                "qrcode": {
+                    "title": "Smart QR Code",
+                    "description": "Autenticação rápida e segura para visitantes"
+                },
+                "marketing": {
+                    "title": "Marketing Integrado",
+                    "description": "Campanhas WhatsApp e Email com editor HTML avançado"
+                }
+            }
+        },
+        "features": {
+            "checkin_manual": "Registo e check-in manual",
+            "realtime": "Monitorização em tempo real",
+            "history": "Histórico completo de visitas",
+            "notifications": "Notificações automáticas",
+            "title": "Funcionalidades Completas",
+            "subtitle": "Tudo o que precisa para gerir visitantes, comunicação e relatórios numa única plataforma."
+        },
+        "reports": {
+            "department": "Análise por departamento",
+            "manager": "Análise por gestor",
+            "filters": "Filtros por períodos personalizados",
+            "export": "Exportação em PDF e CSV"
+        },
+        "qrcode": {
+            "public": "Check-in público via link/QR",
+            "auth": "Autenticação segura",
+            "expiration": "QR Codes com expiração",
+            "scanner": "Scanner integrado na app"
+        },
+        "marketing": {
+            "editor": "Editor HTML avançado",
+            "templates": "Templates personalizáveis",
+            "history": "Histórico de campanhas",
+            "metrics": "Métricas de entrega e abertura"
+        },
+        "pricing": {
+            "title": "Planos Transparentes",
+            "subtitle": "Escolha o plano ideal para o tamanho da sua empresa"
+        },
+        "cta": {
+            "title": "Experimente já o PortaControl e transforme a forma como a sua empresa gere visitas e comunicação",
+            "subtitle": "Junte-se a centenas de empresas que já confiam no PortaControl para gerir os seus visitantes",
+            "button": "Começar Agora - Grátis",
+            "demoButton": "Agendar Demonstração Online",
+            "secure": "Dados Seguros",
+            "support": "Suporte 24/7",
+            "uptime": "99.9% Uptime"
+        },
+        "footer": {
+            "description": "Software de Gestão de Entrada e Saída de visitantes com controlo de acessos digital para empresas e instituições em Moçambique e para o resto do mundo.",
+            "links": "Links Rápidos",
+            "contact": "Contacto",
+            "copyright": "© {{year}} PortaControl. Todos os direitos reservados."
+        },
+        "title_part1": "Transforme a gestão de ",
+        "visitors": "visitantes",
+        "title_part2": " da sua empresa",
+        "check-in": "Check-in"
+    },
+    "settings": {
+        "title": "Configurações da Empresa",
+        "profile": "Meu Perfil",
+        "general": "Dados da Empresa",
+        "smtp": "Email SMTP",
+        "departments": "Departamentos",
+        "users": "Utilizadores",
+        "plans": "Plano",
+        "companyInfo": "Informações da Empresa",
+        "companyName": "Nome da Empresa",
+        "companyNamePlaceholder": "Nome da sua empresa",
+        "website": "Website",
+        "phone": "Telefone Principal",
+        "email": "Email de Contacto",
+        "address": "Morada Completa",
+        "addressPlaceholder": "Rua, número, bairro",
+        "city": "Cidade",
+        "country": "País",
+        "nuit": "NUIT / Número Fiscal",
+        "nuitPlaceholder": "Número de Identificação Tributária",
+        "logo": "Logotipo da Empresa",
+        "uploadLogo": "Carregar logotipo",
+        "dragDrop": "ou arraste e solte",
+        "smtpConfig": "Configuração SMTP",
+        "smtpHost": "Servidor SMTP",
+        "smtpPort": "Porta",
+        "smtpUsername": "Utilizador",
+        "smtpPassword": "Palavra-passe",
+        "smtpFromEmail": "Email de Envio",
+        "smtpFromName": "Nome de Envio",
+        "smtpUseTLS": "Usar TLS/SSL",
+        "testConnection": "Testar Ligação",
+        "testEmailSent": "Email de teste enviado com sucesso",
+        "smtpSaved": "Configurações SMTP guardadas",
+        "currentPlan": "Plano Atual",
+        "active": "Ativo",
+        "expiresOn": "Expira em",
+        "managePlan": "Gerir Plano",
+        "upgrade": "Fazer Upgrade",
+        "changePlan": "Alterar Plano",
+        "billingHistory": "Histórico de Faturação",
+        "invoice": "Fatura",
+        "date": "Data",
+        "amount": "Montante",
+        "status": "Estado",
+        "method": "Método",
+        "paid": "Pago",
+        "pending": "Pendente",
+        "noInvoices": "Nenhuma fatura encontrada",
+        "perMonth": "/mês",
+        "free": "Grátis",
+        "popular": "Popular",
+        "current": "Atual",
+        "selectPlan": "Selecione um plano",
+        "chooseNewPlan": "Escolha seu novo plano",
+        "selectedPlan": "Plano selecionado",
+        "loadingPlans": "A carregar planos...",
+        "planActivated": "Plano Ativado!",
+        "upgradeSuccess": "O seu upgrade foi processado com sucesso.",
+        "paymentError": "Erro no Pagamento",
+        "upgradeError": "Falha ao processar upgrade",
+        "companyInfoDescription": "Preencha os dados de faturação"
+    },
+    "auth": {
+        "login": "Entrar",
+        "signup": "Criar Conta",
+        "email": "Email",
+        "password": "Palavra-passe",
+        "fullName": "Nome Completo",
+        "namePlaceholder": "O seu nome",
+        "confirmPassword": "Confirmar Palavra-passe",
+        "forgotPassword": "Esqueceu a palavra-passe?",
+        "noAccount": "Não tem conta?",
+        "hasAccount": "Já tem conta?",
+        "signupNow": "Criar Conta",
+        "loginNow": "Entrar",
+        "loginDescription": "Introduza as suas credenciais para aceder",
+        "signupDescription": "Preencha os dados para criar a sua conta",
+        "emailInvalid": "Email inválido",
+        "passwordTooShort": "Senha deve ter pelo menos 6 caracteres",
+        "nameTooShort": "Nome deve ter pelo menos 2 caracteres",
+        "passwordsDontMatch": "Senhas não coincidem",
+        "emailTaken": "Este email já está registado",
+        "invalidLogin": "Email ou senha incorretos",
+        "accountCreated": "Conta criada",
+        "welcome": "Bem-vindo ao PortaControl!",
+        "signInWithGoogle": "Entrar com Google",
+        "or": "ou"
+    },
+    "checkout": {
+        "title": "Finalizar Registo",
+        "selectPlan": "Escolher Plano",
+        "selectPlanDescription": "Selecione o plano ideal para a sua empresa",
+        "paymentMethod": "Método de Pagamento",
+        "paymentMethodDescription": "Escolha como deseja pagar",
+        "selectPaymentMethod": "Selecione o método de pagamento",
+        "mpesa": "M-Pesa",
+        "mpesaDescription": "Pagamento móvel Vodacom",
+        "emola": "e-Mola",
+        "emolaDescription": "Pagamento móvel Movitel",
+        "card": "Cartão de Crédito/Débito",
+        "phoneNumber": "Número M-Pesa/eMola",
+        "phoneNumberDetail": "Insira o número que irá realizar o pagamento (Ex: 841234567)",
+        "phoneNumberHint": "Insira o número que irá realizar o pagamento.",
+        "processing": "A processar o seu pedido...",
+        "processingDetail": "Estamos a configurar a sua conta e a gerar a fatura.",
+        "pleaseWait": "Por favor, aguarde um momento.",
+        "redirecting": "A Redirecionar...",
+        "redirectingToPayment": "Estamos a redirecionar para a página de pagamento seguro.",
+        "dontClose": "Por favor, não feche esta janela.",
+        "success": "Conta Criada com Sucesso!",
+        "planActivated": "O seu plano",
+        "planActivating": "O seu novo plano já está a ser ativado.",
+        "error": "Falha ao processar checkout",
+        "pendingPayment": "Pagamento Pendente",
+        "pendingPaymentDetail": "Não foi possível iniciar o pagamento automático, mas a sua conta foi criada. Pode tentar pagar mais tarde nas definições.",
+        "confirmAndPay": "Confirmar e Pagar",
+        "orderSummary": "Resumo do Pedido",
+        "monthlyBilling": "Cobrança mensal",
+        "unlimited": "Ilimitados",
+        "visitorsPerMonth": "visitantes/mês",
+        "users": "utilizadores",
+        "departments": "departamentos",
+        "apiAccess": "Acesso API",
+        "attentionToPhone": "Atenção ao seu telemóvel:",
+        "paymentRequestSent": "Enviamos um pedido de pagamento para",
+        "paymentRequestSentTo": "Enviamos um pedido de pagamento para o telemóvel informado",
+        "step1": "Introduza o PIN do M-Pesa/eMola no seu telemóvel para confirmar.",
+        "step2": "A sua fatura e recibo foram enviados para o seu email.",
+        "redirectingIn": "A redirecionar para o Dashboard em",
+        "seconds": "segundos...",
+        "goToDashboard": "Ir para o Dashboard Agora",
+        "requestSent": "Pedido Enviado!",
+        "nextSteps": "Próximos passos:",
+        "pageWillUpdate": "A página irá atualizar em",
+        "receiptSent": "O recibo foi enviado para o seu email."
+    },
+    "currency": {
+        "mzn": "MZN",
+        "usd": "USD",
+        "symbol": {
+            "mzn": "MT",
+            "usd": "$"
+        }
+    },
+    "reports": {
+        "title": "Relatórios e Análises",
+        "subtitle": "Análise detalhada de visitantes",
+        "exportCSV": "Exportar CSV",
+        "exportPDF": "Exportar PDF",
+        "totalVisitors": "Total Visitantes",
+        "active": "Ativos",
+        "finished": "Finalizados",
+        "pending": "Pendentes",
+        "satisfaction": "Satisfação (NPS)",
+        "reviews": "avaliações recebidas",
+        "recentFeedback": "Comentários Recentes",
+        "departmentRanking": "Ranking Departamentos (Avaliações)",
+        "managerRanking": "Ranking Gestores (Avaliações)",
+        "recentVisitors": "Visitantes Recentes",
+        "noData": "Sem dados",
+        "generatingPDF": "Gerando PDF..."
+    },
+    "checkin": {
+        "title": "Terminal de Check-in/Check-out",
+        "subtitle": "Interface para recepção e visitantes",
+        "terminalTitle": "Terminal de Check-in",
+        "greeting": "Bem-vindo! Por favor, faça o seu check-in ou check-out.",
+        "checkInBtn": "Check-in",
+        "checkInDesc": "Registar entrada na empresa",
+        "checkOutBtn": "Check-out",
+        "checkOutDesc": "Registar saída da empresa",
+        "activeVisitors": "Visitantes Ativos",
+        "noActiveVisitors": "Nenhum visitante ativo no momento",
+        "searchPlaceholder": "Pesquisar por nome, código ou telefone...",
+        "manualRegister": "Registo Manual",
+        "confirmCheckIn": "Confirmar Check-in",
+        "confirmCheckOut": "Sair",
+        "successCheckIn": "Check-in realizado!",
+        "successCheckOut": "Check-out realizado!",
+        "welcome": "Bem-vindo"
+    },
+    "campaigns": {
+        "title": "Campanhas de Marketing",
+        "subtitle": "Envie campanhas por WhatsApp e Email",
+        "newCampaign": "Nova Campanha",
+        "createCampaign": "Criar Campanha",
+        "campaignTitle": "Título",
+        "channel": "Canal",
+        "useTemplate": "Usar Template",
+        "subject": "Assunto",
+        "content": "Conteúdo da Mensagem",
+        "variables": "Variáveis disponíveis",
+        "totalCampaigns": "Total Campanhas",
+        "sent": "Enviadas",
+        "drafts": "Rascunhos",
+        "searchPlaceholder": "Pesquisar campanhas...",
+        "all": "Todas",
+        "send": "Enviar",
+        "delete": "Eliminar",
+        "confirmDelete": "Eliminar campanha?",
+        "filterStatus": "Filtrar por status",
+        "selectAll": "Selecionar Todos",
+        "sendCampaign": "Enviar Campanha",
+        "sending": "Enviando...",
+        "sentSuccess": "Campanha enviada!",
+        "noRecipients": "Nenhum destinatário encontrado",
+        "status": {
+            "draft": "Rascunho",
+            "scheduled": "Agendada",
+            "sent": "Enviada",
+            "failed": "Falhou"
+        },
+        "errors": {
+            "selectRecipient": "Selecione pelo menos um destinatário"
+        },
+        "noContent": "Sem conteúdo",
+        "featureName": "Campanhas de Email",
+        "editCampaign": "Editar Campanha",
+        "updateCampaign": "Atualizar Campanha",
+        "updateSuccess": "Campanha atualizada com sucesso",
+        "preview": "Pré-visualizar",
+        "resend": "Reenviar"
+    },
+    "whatsapp": {
+        "title": "WhatsApp Business",
+        "subtitle": "Conecte e envie mensagens via WhatsApp",
+        "newInstance": "Nova Instância",
+        "createInstance": "Criar Nova Instância WhatsApp",
+        "instanceName": "Nome da Instância",
+        "createAndGenerate": "Criar e Gerar QR Code",
+        "noInstances": "Nenhuma instância configurada",
+        "connect": "Conectar",
+        "disconnect": "Desconectar",
+        "scanQR": "Escaneie com WhatsApp",
+        "chat": "Chat",
+        "queue": "Fila de Envios",
+        "history": "Histórico",
+        "visitors": "Visitantes",
+        "sendMessage": "Enviar",
+        "typeMessage": "Escreva uma mensagem...",
+        "bulkSend": "Envio em Massa",
+        "instanceNamePlaceholder": "Ex: principal, suporte, vendas",
+        "instanceNameHelp": "Este nome identifica sua conexão WhatsApp",
+        "instanceNameRequired": "Nome da instância é obrigatório",
+        "instanceNameExists": "Este nome já existe",
+        "instanceNameInUse": "Este nome já está em uso",
+        "suggestedName": "Escolha outro nome. Sugestão: {{name}}",
+        "creating": "Criando...",
+        "generating": "Gerando...",
+        "instanceCreated": "Instância criada",
+        "qrCodeGenerated": "QR Code gerado!",
+        "scanWithWhatsapp": "Escaneie com o WhatsApp",
+        "clickToConnect": "Clique em conectar para gerar o QR code",
+        "errorCreating": "Falha ao criar instância",
+        "serviceNotConfigured": "Serviço WhatsApp não configurado no Supabase. Verifique os Secrets.",
+        "instanceError": "Erro na Instância",
+        "errorConnecting": "Falha ao conectar",
+        "statusUpdated": "Status atualizado",
+        "disconnected": "Desconectado",
+        "disconnectedMsg": "WhatsApp foi desconectado",
+        "errorDisconnecting": "Falha ao desconectar",
+        "instanceRemoved": "Instância removida",
+        "confirmDelete": "Eliminar instância?",
+        "selectVisitor": "Selecione um visitante com telefone",
+        "instanceNotConnected": "Instância não está conectada",
+        "messageSent": "Mensagem enviada!",
+        "writeMessage": "Escreva uma mensagem",
+        "queueAdded": "Mensagens adicionadas à fila",
+        "queueCount": "{{count}} mensagens aguardando envio",
+        "instanceNotConnectedTitle": "Instância não conectada",
+        "selectInstanceTitle": "Selecione uma instância",
+        "connectToStart": "Conecte o WhatsApp para enviar mensagens",
+        "selectConnectedInstance": "Clique numa instância conectada para começar",
+        "createFirst": "Criar Primeira Instância",
+        "instancesTitle": "Instâncias",
+        "refresh": "Atualizar",
+        "historyTitle": "Histórico de Mensagens",
+        "historySubtitle": "Clique no ícone de histórico ao lado de cada visitante para ver o histórico completo de mensagens.",
+        "viewHistory": "Ver Histórico",
+        "status": {
+            "connected": "Conectado",
+            "connecting": "Conectando",
+            "disconnected": "Desconectado"
+        },
+        "tabs": {
+            "chat": "Chat",
+            "queue": "Fila de Envios",
+            "history": "Histórico"
+        },
+        "filters": {
+            "single": "Individual",
+            "all": "Todos",
+            "pending": "Pendentes",
+            "active": "Ativos"
+        },
+        "selectVisitorToStart": "Selecione um visitante para iniciar"
+    },
+    "templates": {
+        "title": "Templates de Mensagens",
+        "subtitle": "Gerir templates de WhatsApp e Email para todos os cenários",
+        "newTemplate": "Novo Template",
+        "editTemplate": "Editar Template",
+        "createTemplate": "Criar Template",
+        "templateName": "Nome do Template",
+        "category": "Categoria",
+        "content": "Conteúdo",
+        "variables": "Variáveis disponíveis (clique para inserir)",
+        "noTemplates": "Nenhum template nesta categoria",
+        "preview": "Preview",
+        "categories": {
+            "boas-vindas": {
+                "name": "Boas-vindas",
+                "description": "Mensagens de boas-vindas ao chegar"
+            },
+            "check-in": {
+                "name": "Check-in",
+                "description": "Notificações de chegada para responsáveis"
+            },
+            "check-out": {
+                "name": "Check-out",
+                "description": "Mensagens de despedida e agradecimento"
+            },
+            "agendamentos": {
+                "name": "Agendamentos",
+                "description": "Confirmações e lembretes de visitas"
+            },
+            "sala-espera": {
+                "name": "Sala de Espera",
+                "description": "Informações durante a espera"
+            },
+            "seguranca": {
+                "name": "Segurança",
+                "description": "Alertas e instruções de segurança"
+            },
+            "avaliacao": {
+                "name": "Avaliação",
+                "description": "Solicitações de feedback e avaliação"
+            },
+            "follow-up": {
+                "name": "Follow-up",
+                "description": "Acompanhamento pós-visita"
+            },
+            "ocasioes-especiais": {
+                "name": "Ocasiões Especiais",
+                "description": "Eventos e datas comemorativas"
+            },
+            "emergencia": {
+                "name": "Emergência",
+                "description": "Comunicações de emergência"
+            }
+        },
+        "globalTemplates": "Templates Globais",
+        "globalSubtitle": "Gerencie os templates padrão disponíveis para todas as empresas.",
+        "newGlobal": "Novo Template Global",
+        "editGlobal": "Editar Template Global",
+        "createGlobal": "Criar Template Global",
+        "availableVariables": "Variáveis Disponíveis",
+        "clickToInsert": "Clicar para Inserir no",
+        "subject": "Assunto",
+        "body": "Corpo",
+        "variableLabels": {
+            "visitorName": "Nome do Visitante",
+            "companyName": "Nome da Empresa",
+            "departmentName": "Departamento",
+            "managerName": "Responsável",
+            "visitDate": "Data da Visita",
+            "visitTime": "Hora da Visita",
+            "visitorCode": "Código do Visitante",
+            "visitorNameAlt": "Nome (alternativo)"
+        },
+        "placeholders": {
+            "search": "Procurar templates...",
+            "name": "Ex: Boas-vindas VIP",
+            "subject": "Ex: Bem-vindo(a) à {company_name}",
+            "content": "Use {variavel} para campos dinâmicos"
+        },
+        "previewTitle": {
+            "title": "Preview",
+            "variablesInfo": "Variáveis substituídas por valores de exemplo:",
+            "emailSubject": "Assunto",
+            "systemName": "Software de Gestão de Visitantes"
+        },
+        "messages": {
+            "errorCompany": "Precisa estar associado a uma empresa",
+            "errorUpdate": "Falha ao atualizar template",
+            "successUpdate": "Template atualizado",
+            "errorCreate": "Falha ao criar template",
+            "successCreate": "Template criado",
+            "errorDelete": "Falha ao remover template",
+            "successDelete": "Template removido",
+            "createFirst": "Crie um novo template para começar a enviar mensagens personalizadas"
+        },
+        "default": "Padrão",
+        "active": "Ativo"
+    },
+    "billing": {
+        "title": "Plano e Faturação",
+        "subtitle": "Gerencie o seu plano e veja o uso atual",
+        "currentPlan": "Plano Atual",
+        "active": "Ativo",
+        "expired": "Expirado",
+        "pending": "Pendente",
+        "expiresIn": "Expira em",
+        "visitorsLimit": "Visitantes (mês)",
+        "departmentsLimit": "Departamentos",
+        "usersLimit": "Utilizadores",
+        "features": {
+            "reports": "Relatórios",
+            "whatsapp": "WhatsApp",
+            "emailCampaigns": "Campanhas Email",
+            "api": "API"
+        },
+        "availablePlans": "Planos Disponíveis",
+        "upgrade": "Fazer Upgrade",
+        "contactSales": "Contactar Vendas",
+        "paymentHistory": "Histórico de Faturação",
+        "needCustom": "Precisa de um plano personalizado?",
+        "enterpriseSolution": "Entre em contacto para soluções enterprise",
+        "loading": "A carregar planos...",
+        "free": "Grátis",
+        "unlimited": "Ilimitado",
+        "perMonth": "/mês",
+        "current": "Atual",
+        "featuresList": {
+            "visitors": "visitantes/mês",
+            "departments": "departamentos",
+            "users": "utilizadores",
+            "advancedReports": "Relatórios avançados",
+            "integratedWhatsapp": "WhatsApp integrado",
+            "emailCampaigns": "Campanhas de Email",
+            "apiAccess": "Acesso à API"
+        }
+    },
+    "qrcodes": {
+        "title": "QR Codes",
+        "subtitle": "Geração e gestão de QR Codes para visitantes",
+        "company": "Empresa",
+        "visitors": "Visitantes",
+        "scanner": "Scanner",
+        "companyQR": "QR Code da Empresa",
+        "companyQRDesc": "Este QR Code permite aos visitantes fazer check-in rápido através do telemóvel.",
+        "copyLink": "Copiar Link",
+        "downloadPNG": "Download PNG",
+        "searchVisitors": "Pesquisar visitantes...",
+        "noVisitors": "Nenhum visitante encontrado",
+        "regenerate": "Regenerar"
+    },
+    "visitors": {
+        "title": "Visitantes",
+        "subtitle": "Gestão completa de visitantes",
+        "newVisitor": "Novo Visitante",
+        "searchPlaceholder": "Pesquisar por nome...",
+        "filters": {
+            "all": "Todos",
+            "active": "Ativos",
+            "finished": "Finalizados",
+            "pending": "Pendentes"
+        },
+        "table": {
+            "name": "Nome",
+            "department": "Departamento",
+            "checkIn": "Entrada",
+            "checkOut": "Saída",
+            "status": "Status",
+            "rating": "Avaliação",
+            "actions": "Ações"
+        },
+        "status": {
+            "active": "Ativo",
+            "finished": "Finalizado",
+            "pending": "Pendente",
+            "checked_in": "Ativo",
+            "checked_out": "Finalizado"
+        },
+        "form": {
+            "edit": "Editar Visitante",
+            "create": "Novo Visitante",
+            "fullName": "Nome Completo",
+            "email": "Email",
+            "phone": "Telefone",
+            "document": "Documento",
+            "company": "Empresa",
+            "department": "Departamento",
+            "manager": "Gestor",
+            "observation": "Observação",
+            "save": "Guardar",
+            "register": "Registar"
+        }
+    },
+    "coupons": {
+        "title": "Gestão de Cupons",
+        "subtitle": "Crie e gerencie códigos promocionais para pagamentos.",
+        "newCoupon": "Novo Cupom",
+        "editCoupon": "Editar Cupom",
+        "code": "Código Promocional",
+        "discountType": "Tipo de Desconto",
+        "percentage": "Porcentagem (%)",
+        "fixed": "Valor Fixo (MT)",
+        "value": "Valor",
+        "limit": "Limite de Usos (Opcional)",
+        "unlimited": "Ilimitado",
+        "expiry": "Expira em (Opcional)",
+        "active": "Cupom Ativo",
+        "searchPlaceholder": "Buscar cupons...",
+        "noCoupons": "Nenhum cupom encontrado.",
+        "table": {
+            "code": "Código",
+            "discount": "Desconto",
+            "uses": "Usos",
+            "expiry": "Expiração",
+            "status": "Status",
+            "actions": "Ações"
+        },
+        "status": {
+            "active": "Ativo",
+            "inactive": "Inativo"
+        },
+        "messages": {
+            "errorFields": "Preencha os campos obrigatórios",
+            "successCreate": "Cupom criado",
+            "errorCreate": "Falha ao criar cupom. Verifique se o código já existe.",
+            "successUpdate": "Cupom atualizado",
+            "errorUpdate": "Falha ao atualizar cupom",
+            "confirmDelete": "Tem certeza que deseja excluir este cupom?",
+            "successDelete": "Cupom excluído",
+            "errorDelete": "Falha ao excluir cupom"
+        }
+    }
+}
